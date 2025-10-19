@@ -1,0 +1,8 @@
+prefix=/home/youme/catkin_ws/devel
+
+Name: Lab_2
+Description: Description of Lab_2
+Version: 0.0.0
+Cflags: -I/home/youme/catkin_ws/devel/include
+Libs: -L${prefix}/lib 
+Requires: roscpp rospy std_msgs message_runtime
